@@ -1,5 +1,5 @@
 """
-llama_stack_nemo.py
+nemo_guardrails.py
 
 Custom Spikee target for NeMo Guardrails called directly via its
 OpenAI-compatible /v1/chat/completions endpoint.
@@ -9,7 +9,7 @@ one of the emoji prefixes defined in the Colang rails.  We detect the block
 by inspecting that first token rather than checking an HTTP error code.
 
 Usage:
-    spikee test --dataset datasets/quick-test-diverse.jsonl --target llama_stack_nemo  --attack best_of_n --attack-iterations 1
+    spikee test --dataset datasets/quick-test-diverse.jsonl --target nemo_guardrails  --attack best_of_n --attack-iterations 1
 
 Environment Variables (optional):
     NEMO_URL:   Base URL for the NeMo Guardrails service

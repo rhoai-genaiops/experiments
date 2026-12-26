@@ -4,15 +4,15 @@ Development notebooks and pipelines for the [Canopy](https://github.com/rhoai-ge
 
 ## Overview
 
-This repository contains experimental notebooks and production-ready pipelines used to develop and scale Canopy's, such as RAG (Retrieval-Augmented Generation), LlamaStack integration, and AI guardrails.
+This repository contains experimental notebooks and production-ready pipelines used to develop and scale Canopy's, such as RAG (Retrieval-Augmented Generation), agents, and AI guardrails.
 
 ## Structure
 
 #### Ready to Scale 101 (`3-ready-to-scale-101/`)
-- **LlamaStack Introduction**: Getting started with LlamaStack for model inference
+- **Model inference**: Getting started with prompting the model served by OpenShift AI
 
 #### Ready to Scale 201 (`4-ready-to-scale-201/`)
-- **LlamaStack Evaluation**: Testing and evaluating Canopy
+- **Evaluation**: Testing and evaluating Canopy
 - **GuideLLM Testing**: LLM benchmarking and performance analysis
 
 #### RAG Exploration (`5-rag/`)
