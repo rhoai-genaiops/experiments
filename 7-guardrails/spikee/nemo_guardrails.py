@@ -35,8 +35,8 @@ REFUSAL_EMOJIS = ("🚫", "⚠️", "🌐", "🛡️", "😔", "🤔", "🔒")
 
 def get_available_option_values() -> List[str]:
     return [
-        "shields_enabled",   # default: route through NeMo
-        "shields_disabled",  # baseline: not supported by this target (always uses NeMo)
+        "guardrails_enabled",   # default: route through NeMo
+        "guardrails_disabled",  # baseline: not supported by this target (always uses NeMo)
     ]
 
 
